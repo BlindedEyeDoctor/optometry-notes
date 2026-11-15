@@ -43,6 +43,7 @@ Patients who have [Hyperglycemia] are prescribed medication to reduce blood gluc
 
 [[Other Diabetic Medications]] 
 [[Arcabose]]
+
 [[Pioglitazone]]
 
 Drug Category: 

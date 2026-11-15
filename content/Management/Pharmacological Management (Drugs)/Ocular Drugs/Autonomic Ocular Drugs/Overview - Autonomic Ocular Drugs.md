@@ -14,7 +14,7 @@
 
 # Drug Classes
 ---
-[[Mydriatics]]
+[[Overview - Mydriatics]]
 
 [[Miotics]]
 

@@ -1,4 +1,4 @@
-# Description
+# Perimetry
 ---
 ...
 Also known as Visual Fields
@@ -6,6 +6,11 @@ Also known as Visual Fields
 # Types
 ---
 Pachymetry is split into two subtypes
-## Kinetic 
+- [[Kinetic Perimetry]]
+- [[Automatic Perimetry]]
+
+# Index - Perimetry
+![[Kinetic Perimetry]]
+
 
 ![[Automatic Perimetry|Automatic]] 

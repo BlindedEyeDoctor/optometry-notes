@@ -9,6 +9,7 @@ This project came to be on the 31st of June 2026, and was published online via G
 ### Theory
 - [[Overview - Parts of the Eye|Anatomy of the Eye]]
 - [[Overview - Ocular Diseases|Diseases of the Eye]]
+- [[Overview - Biological Processes]]
 ### Practice 
 - [[Overview - Risk Factors|Patient Risk Factors]]
 - [[Overview - Presenting Symptoms|Patient Presentation]]
@@ -32,5 +33,6 @@ This project was made possible using:
 1.3 (14/09/2026) - Moved Drugs under new Management Option. Revised main. Added more information. 
 1.4 (11/10/2026) - Continued working on filling in more information
 1.5 (16/10/2026) - Continued working on filling in more information, added cross-devise info sharing via "Obsidian Vault Sync"
+1.6 (15/11/2026) - Continued working on filling in more information, areas include: Pharmacology, Optic Diseases and Clinical Signs Areas
 ## Known Issues
 None reported

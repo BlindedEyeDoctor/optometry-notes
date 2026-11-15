@@ -2,6 +2,12 @@
 ---
 [[Overview - Uveitis|Uveitis]], in essence is the inflammation of the [[Uvea]], but it also encompasses several different layers that are in close proximity.
 #Ocular_Diseases = #Uveitis
+# Navigation
+---
+[[Overview - Ocular Diseases]]
+# Tags
+---
+#Uvea #Autoimmune #Inflamation #Infectious 
 # Forms - Types
 ---
 Uveitis comes in four forms. 

@@ -39,36 +39,16 @@ Drug companies add additional compounds into pills and medications in order to s
 - [[Preservatives]]
 # Drug Dosing Methods
 ---
-There are many ways to administer a drug. From MMED3934 - Principles of Pharmacology and Toxicology - we learned about the following methods of delivery:
-- Oral 
-	- GI tract Absorption
-- Intravenous 
-	- Venous Injection
-- Intraarterial
-	- Arterial injection
-- Intramuscular
-	- Muscular injection
-- Gels/Patches
-	- Epidermis Absorption
-- Topical Ophthalmic Administration
-	- Eye drops
-
-In OPTO 3010 - Ocular pharmacology - we additionally learned the following methods of delivery:
-- Ocular Inserts
-	- Intravitreal Implants to dose drug at a steady pace to aid compliance.
-
-- Intracameral
-	- [Anterior Chamber] Injection
-- Periocular: Subconjunctival, Sub-tenon, Peribulbar, Retrobulbar
-	- Bypass [Conjunctiva] and [Corneal Epithelium]
-- Intraocular/Intravitreal
-	- [Vitreous Humor](obsidian://open?vault=Diseases%20and%20Associated%20Symptoms&file=Optometry%20Notes%2FManagement%2FDrugs%2FVitreous%20Humor) Injection
-![[Image - Ocular Drug Dosing.png]]
-# Categories
+[[Drug Dosing]]
+# Contents - Pharmacological Management
+---
+- [[Overview - Systemic Drugs]]
+- [[Overview - Ocular Drugs]]
+# Index - Pharmacological Management
 ---
 ![[Overview - Systemic Drugs]]
 
-![[Overview - Ocular Drugs]]
+![[Overview - Ocular Drugs#Content - Ocular Drugs]]
 
 # Drug Resources
 ---

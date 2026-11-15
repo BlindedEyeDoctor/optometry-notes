@@ -32,3 +32,8 @@ History taking is most effective following the acronym LOFTSEA, which abbreviate
 	- How does it impact everyday routine?
 - A - Associated Factors/Symptoms
 	- Are there any secondary symptoms, like nausea or blurred vision?
+
+# Glaucoma 
+---
+"Simple rules have no problems"
+![[Image - Glaucoma History Taking, the 5 Rs.png]]

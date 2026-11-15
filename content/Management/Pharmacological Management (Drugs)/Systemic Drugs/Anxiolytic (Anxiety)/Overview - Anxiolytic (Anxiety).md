@@ -6,7 +6,7 @@ tags:
 aliases:
   - Anti-Anxiety
 ---
-# Description 
+# Anxiolytic 
 ---
 - Two types of Anxiety
 	- Normal state that helps you focus your attention. 
@@ -17,6 +17,8 @@ aliases:
 - Have a variety of symptoms
 	- GAD, panic attacks & panic disorder, social anxiety disorder, OCD, body dysmorphic disorder
 
+#Management = #Pharmacological_Mangement 
+#Systemic_Drugs = #Anti-Anxiety 
 
 # Pathophysiology
 ---

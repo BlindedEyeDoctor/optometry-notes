@@ -27,8 +27,9 @@ Some health conditions can be managed/treated without the use of drugs. Doctors 
 - Warm Compress
 - Lid hygiene
 - Eyelid Massage, Meibomian Gland Expressin
-- Cold Cmpress
+- Cold Cpmpress
 - Punctal Plugs
+	- More under Clinical Management 
 
 [[Optical/Vision Related Strategies]]
 - Spectacles 
@@ -49,4 +50,4 @@ Some health conditions can be managed/treated without the use of drugs. Doctors 
 	- Vitamins and Minerals
 	- [[Overview - Vitamins and Minerals]]
 
-[[Observation]]
+

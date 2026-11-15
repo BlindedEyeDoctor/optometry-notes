@@ -31,10 +31,7 @@ Affects the Lens
 - [[Overview - Cataracts]]
 Affects the Retina
 - [[Overview - Retinal Diseases]]
-Affects the Optic Nerve
-- [[Overview - Galucoma]]
-- [[Overview - Optic Neuropathies]]
+Affects the Visual Pathway
+- [[Overview - Neural Diseases]]
 
-Impacts image processing 
-[[Overview - Neural Diseases]]
 

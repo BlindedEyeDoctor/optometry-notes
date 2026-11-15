@@ -1,13 +1,16 @@
 # Ocular Drugs
 ---
-A list of drugs you might administer/prescribe to inform or as a response to a diagnosis.  
-#Pharmacological_Mangement #Ocular_Drugs 
-
+A list of drugs you might administer/prescribe to inform or as a response to a diagnosis. 
+- Note: Patients may already be on a ocular drug administered by another practitioner, or perhaps an unknown one overseas. 
+#Pharmacological_Mangement = #Ocular_Drugs 
+# Content - Ocular Drugs
+---
+Ocular drugs are used to treat a variety of [[Overview - Ocular Diseases|Ocular Diseases]]. Below is a list of diseases that maybe treated with ocular drugs. 
 - Dry Eye
 	- [[Overview - Ocular Lubricants]]
 - [[Overview - Autonomic Ocular Drugs]]
 	- Pupil Dilation
-		- [[Mydriatics]]
+		- [[Overview - Mydriatics]]
 	- Pupil Constriction
 		- [[Miotics]]
 	- Accommodation Paralysis
@@ -23,13 +26,13 @@ A list of drugs you might administer/prescribe to inform or as a response to a d
 - Glaucoma
 	- [[Overview - Glaucoma Medication]]
 - Pain
-	- [[Ocular Anti-Nociceptive]]
+	- [[Overview - Ocular Anti-Nociceptive]]
 - Anesthetics
-	- [[Ocular Anesthetics]]
+	- [[Overview - Ocular Anesthetics]]
 
 
 
 - Contact Lens Solutions
 	- [[Contact Lens Solutions]]
 - Antibacterial Medication
-	- [[Ocular Anti-Bacterials]]
+	- [[Overview - Ocular Anti-Bacterials]]

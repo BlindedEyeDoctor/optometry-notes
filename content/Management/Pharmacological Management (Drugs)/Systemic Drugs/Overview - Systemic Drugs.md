@@ -9,6 +9,8 @@ A list of drugs your patient may already be on when they present to clinic. Pati
 	- [[Overview - Cholesterol Medication]]
 - Hyperglycemia:
 	- [[Overview - Diabetic Medication]]
+- Inflamation
+	- [[Overview - Corticosteroids]]
 - Neuropathic Pain:
 	- [[Overview - Anti-Neuropathic]]
 - Nociceptive Pain:
