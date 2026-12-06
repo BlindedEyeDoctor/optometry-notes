@@ -3,12 +3,17 @@
 This page hopes to outline all the organization liberties taken to make these notes as comprehensible as possible. 
 # File Browser
 --- 
-In accordance to the Obsidian's note-taking structure, locally, webpages are stored as individual note documents. In both online and local platforms, specific notes are assigned a 'pathway' akin to that of the 'File browser' with its whereabouts being expressed as a pathway corresponding to the names of the folders it is within. 
+In accordance to the Obsidian's note-taking structure, each webpage is stored locally on my computer as individual note documents (henceforth referred to as '*doccuments*'). Specific doccuments are assigned a 'pathway' akin to that of the 'File browser' corresponding to the names of the folders it is within. 
+- i.e. The note file '*Sodium Hyaluronate*' 
+	- It is an:
+		- Ingredient in Ocular Lubricants, a Management Option that involves Pharmacology.
+	- Hence it is has been stored and delegated, the following pathway: 
+		- ==content/Management/Pharmacological Management (Drugs)/Ocular Drugs/Ocular Lubricants/Aqueous Components/Sodium Hyaluronate== according to its location within obsidian's file selection. 
 
-List of rules that are relevant to the file pathway storage organization of note files:
-1. Note files are stored in a way that makes sense to the author.
+The following is a list of rules that are relevant to the file pathway, storage and organization of note documents:
+1. Note doccuments are stored in a way that makes sense to the author.
 ==**Disclaimer**==: the Author has ADHD and this is how they perceive the best way notes can be stored.
-2. Note files are stored under the following catagories:
+2. Note doccuments are stored under the following catagories:
 	1. [[Overview - Biological Processes]] - outlining biological processes that are non-exclusive to any specific disease. 
 	2. [[Overview - Clinical Presentation]] - encompassing patient reported symptoms, and clinical appearance on viewing modems, both linked to a comprehensive list of clinically documented '*occurrences*'.
 	3. [[Overview - Management]] - inclusive of conservative, pharmacological and surgical management options. 
