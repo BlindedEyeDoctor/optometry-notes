@@ -36,20 +36,21 @@ Retinal signs are organized by condition caused, structures effected and are tag
 	- Capillary Shunts 
 - [[Collateral Vessels]]
 	- Venous
-- [[Dot and Blot Hemorrhage]]
-	- Looks like a dot/blot
-- [[Flame Hemorrhage]]
-	- Looks like a flame
-- [[Roth Spot]]
-	- Looks like a flame hemorrhage but has a white spot
+- [[Retinal Hemorrhage]]
+	- [[Dot and Blot Hemorrhage]]
+		- Looks like a dot/blot
+	- [[Flame Hemorrhage]]
+		- Looks like a flame
+	- [[Roth Spot]]
+		- Looks like a flame hemorrhage but has a white spot
 - [[Aneurysms]]
 	- Bloating of vessels
 - [[Tortuosity]]
 	- Both Arteries and Veins 'winding' everywhere
 - [[AV Nicking]]
 - [[Vascular Non-perfusion]]
-	- Drop of Capilaries 
-- [[Neovascularization]]
+	- Drop out of Capillaries 
+- [[Retinal Neovascularization]]
 
 ## Retinal Degenerations / Atrophy
 - [[Cotton Wool Spot]]
