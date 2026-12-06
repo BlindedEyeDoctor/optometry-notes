@@ -33,7 +33,7 @@ Retinal signs are organized by condition caused, structures effected and are tag
 - [[Vascular Narrowing and Dilation]]
 	- 
 - [[Inter-Retinal Microvascular Abnormalities|IRMA]]
-	- Artery 
+	- Capillary Shunts 
 - [[Collateral Vessels]]
 	- Venous
 - [[Dot and Blot Hemorrhage]]
