@@ -1,9 +1,11 @@
 # Organization
 ---
 This page hopes to outline all the organization liberties taken to make these notes as comprehensible as possible. 
+
+**Disclaimer**: all following rulings are subject to change. They are also overridden by specific organization styles that better reflect their portrayal and improve clinical understanding and learning; doccumentation of which can be found within their specific organisation doccuments. 
 # File Browser
 --- 
-In accordance to the Obsidian's note-taking structure, each webpage is stored locally on my computer as individual note documents (henceforth referred to as '*doccuments*'). Specific doccuments are assigned a 'pathway' akin to that of the 'File browser' corresponding to the names of the folders it is within. 
+In accordance to the Obsidian's note-taking structure, each webpage is stored locally on my computer as individual note documents (henceforth referred to as '*documents*'). Specific documents are assigned a 'pathway' akin to that of the 'File browser' corresponding to the names of the folders it is within. 
 - i.e. The note file '*Sodium Hyaluronate*' 
 	- It is an:
 		- Ingredient in Ocular Lubricants, a Management Option that involves Pharmacology.
@@ -40,10 +42,8 @@ The following is a list of general rules that apply to tag assigning:
 --- 
 Obsidian as a note-taking software allows the author to insert hyperlinks to link associated documents together. This has the effect of creating a comprehensive network in addition to building a visually represented relationship graph. The author has leveraged this feature to provide professional/clinical insight into a variety of topics. 
 
-The following is a list of general rules that applies to linking documents:
-1. Note Documents listed under [[Overview - Ocular Diseases]]
-# Disclaimer
----
-**Disclaimer**: In all 
+There are no ruling generalizing the use of document links, all rulings are specific and relevant to their topic. The following is a copy of a ruling in effect.  
+- Note Documents listed under [[Overview - Ocular Diseases|Ocular Diseases]] will be linked with the clinical presentation and risk factors it ascertains to with exceptions.
+
 
 
