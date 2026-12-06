@@ -12,11 +12,15 @@ List of rules that are relevant to the file pathway storage organization of note
 	1. [[Overview - Biological Processes]] - outlining biological processes that are non-exclusive to any specific disease. 
 	2. [[Overview - Clinical Presentation]] - encompassing patient reported symptoms, and clinical appearance on viewing modems, both linked to a comprehensive list of clinically documented '*occurrences*'.
 	3. [[Overview - Management]] - inclusive of conservative, pharmacological and surgical management options. 
-	4. [[Overview - Ocular Diseases]] - contains all ocular diseases organised by s
+	4. [[Overview - Ocular Diseases]] - contains all ocular diseases organized by affected structure.
+	5. [[Overview - Parts of the Eye]] - a synopsis of anatomical structures inclusive of the eye and its surroundings. 
+	6. [[Overview - Risk Factors]] - related to ocular diseases, lists out known personal characteristics that may predispose a person to an ocular disease. 
 # Tagging
 ---
 List of rules that are relevant to tagging:
-1. All Note files will be tagged according to their location in the file browser. 
-2. Note files [[Overview - Ocular Diseases|Ocular Diseases]] will be tagged according t 
-3. Note files listed under [[Overview - Pharmacological Management|Pharmacological Management]] will be tagged according to their purpose, and drug class. 
+1. All Note files will be tagged according to their location in the [[Organization#File Browser|File Browser]]. 
+	- This allows each note to be generally tagged with their associated and relevant tags. 
+	- I.e. '*Ocular Diseases*' is assigned to all notes relating to ocular diseases; or '*Drugs*' is assigned to notes relating to Drugs. 
+2. Note files listed under [[Overview - Ocular Diseases|Ocular Diseases]] will be primarily tagged according the specific disease and secondarily their 
+3. Note files listed under [[Overview - Pharmacological Management|Pharmacological Management]] will be tagged according to their purpose. 
 
