@@ -6,12 +6,13 @@ A compilation of "tell tale signs" you may come across upon in practice inclusiv
 | [[index|Main Menu]] |
 | [[Overview - Presenting Symptoms|Next? -> Presenting Symptoms]] |
 | [[Overview - Clinical Signs|Next? -> Clinical Signs]] |
-# Categories - Clinical Presentation
+# Organisation - Clinical Presentation
 ---
-Two categories best bisect clinical presentation. They are:
+Three categories best bisect clinical presentation. They are:
  - [[Overview - Presenting Symptoms|Presenting Symptoms]] contains information about the symptoms patients might present to clinic with. 
- - [[Overview - Clinical Signs|Clinical Signs]] contains information about the signs you might see during assessment.
+ - [[Overview - Clinical Findings|Clinical Findings]] contains information regarding what you would see performing clinical exams.
+ - [[Overview - Clinical Signs|Clinical Signs]] contains the official clinical nomenclature about the signs you might see during assessment.
 
  If you are looking for measurements and the normal/abnormal ranges of findings. They are listed under [[Overview - Risk Factors|risk factors]]. 
--> [[Overview - Structural Measurements]] - In relation to structures of the eye
--> [[Overview - Functional Measurements]] - In relation to production 
+-> [[Overview - Structural Measurements|Structural Measurements]] - In regard to structural deviations 
+-> [[Overview - Functional Measurements|Functional Measurements]] - In regard to systemic production and function 
