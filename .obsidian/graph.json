@@ -85,7 +85,7 @@
       }
     },
     {
-      "query": "",
+      "query": "path:content/Tests  ",
       "color": {
         "a": 1,
         "rgb": 11657298
@@ -99,14 +99,14 @@
       }
     },
     {
-      "query": "",
+      "query": "path:\"content/Management/Conservative Management\"  ",
       "color": {
         "a": 1,
         "rgb": 5431473
       }
     },
     {
-      "query": "",
+      "query": "path:\"content/Management/Pharmacological Management (Drugs)\"  ",
       "color": {
         "a": 1,
         "rgb": 5419488
@@ -120,16 +120,16 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 1.50239800685145,
   "lineSizeMultiplier": 1,
   "collapse-forces": true,
   "centerStrength": 0.518713248970312,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.09647661757317964,
+  "scale": 0.3727287839566895,
   "close": false
 }

@@ -167,5 +167,7 @@ All have the same appearance but have different pathophysiology.
 - [[Bayonetting]]
 	- Vasculature disappears behind the NNR and re-appears
 
+
+
 # Optic Disc Color 
 - 
