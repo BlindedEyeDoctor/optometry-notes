@@ -1,7 +1,7 @@
 ---
 tags:
   - Presenting_Symptoms
-  - Floater
+  - Floaters
   - Vitreous
 ---
 # Description

@@ -1,14 +1,15 @@
 ---
 tags:
   - Presenting_Symptoms
-  - Floater
+  - Floaters
   - Vitreous
 ---
-# Description
-
+# Schafer's Sign
+---
 **Shafer’s sign (“tobacco dust”) = retinal tear until proven otherwise.** It appears as **tiny brown‑orange pigment granules** floating in the anterior vitreous, representing **RPE cells released through a retinal break**.
-
+#Presenting_Symptoms #Posterior #Floaters #Vitreous 
 # Diagnostic Testing
+---
 -  Presentation / History Taking
 	- PX reports **new floaters**, often “specks” or “dust”.
 	- May report **flashes** or **peripheral shadow**.

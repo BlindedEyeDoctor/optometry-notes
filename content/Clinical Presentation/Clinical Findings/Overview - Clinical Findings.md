@@ -16,9 +16,12 @@ Organized into Anterior and Posterior
 
 
 [[Overview - Posterior Clinical Findings]]
+"You are now looking into the eye, looking at the fundus."
 [[Color Changes]]
+"You notice a color change in the fundus."
 - [[Red Fundus]]
-	- [[Hemorrhages]]
+	- [[Flame Hemorrhage]]
+	- [[Dot and Blot Hemorrhage]]
 - [[White Fundus]]
 	- [[Cotton Wool Spot]]
 	- [[Exudates]]
@@ -32,4 +35,7 @@ Organized into Anterior and Posterior
 	- [[Drusen]]
 	- [[Lipofuscin]]
 	- [[Exudates]]
-- 
+- [[Black/Pigmented Fundus]]
+	- [[CHRPE]]
+	- [[Choroidal Nevus]]
+	- [[RPE Hyperplasia]]
