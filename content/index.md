@@ -2,7 +2,9 @@
 ---
 Hi there! I am the Blind Optometrist. I made this website to help organize my scattered thoughts and lay out my thought process as I continue to delve deeper into more complex topics. Here you can learn about the different parts of the eye and surrounding anatomy; patient presentation and clinical signs; types of tests; drugs; risk factors; management options
 
-This project came to be on the 31st of June 2026, and was published online via Github on the 3th of September 2026. 
+This project came to be on the 31st of June 2026, and was initially published online via Github on the 3th of September 2026. I have been tirelessly working on it for my benefit and that of my peers that I have shared it with~ 
+
+For information about updates, see the [[index#Version|Version History]] below.
 # Content - Main Menu
 --- 
 "What would you like to learn about"
@@ -36,5 +38,6 @@ This project was made possible using:
 1.4 (11/10/2026) - Continued working on filling in more information
 1.5 (16/10/2026) - Continued working on filling in more information, added cross-devise info sharing via "Obsidian Vault Sync"
 1.6 (15/11/2026) - Continued working on filling in more information, areas include: Pharmacology, Optic Diseases and Clinical Signs Areas
+1.7 (9/12/2026) - Created Organization note document to document organization rules. Sorted Clinical Signs into Anterior and Posterior Signs. Added 'Clinical Findings' to match with the open-handed interpretation of presenting symptoms. Note: all specific clinical markers are retained under Clinical Signs. 
 ## Known Issues
 None reported
