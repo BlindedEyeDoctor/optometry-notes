@@ -18,7 +18,7 @@ This project came to be on the 31st of June 2026, and was published online via G
 
 Click on any of the above hyperlinks to begin! Hover your mouse over the link if you would like to see what's in store!
 
-For further information regarding note tagging please visit: [[Tagging]]
+For further information regarding note naming, tagging, and general organisation please visit: [[Organization]]
 # Credits
 ---
 This project was made possible using:

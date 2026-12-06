@@ -1,3 +1,11 @@
 views:
   - type: table
     name: View
+    order:
+      - file.basename
+      - tags
+  - type: list
+    name: View 2
+    order:
+      - tags
+    indentProperties: false
