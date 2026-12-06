@@ -25,16 +25,24 @@ The following is a list of rules that are relevant to the file pathway, storage 
 For ease of searching specific documents, clinical diagnosis pipeline, and for visual representation as viewed as a flow chart, multiple 'tags' are assigned to each note document corresponding to demarcated features of the note. 
 
 The following is a list of rules that are relevant to tag assigning:
-1. All Note files will be tagged according to their location in the [[Organization#File Browser|File Browser]]. 
+1. All Note Documents will be tagged according to their location in the [[Organization#File Browser|File Browser]]. 
 	- This allows each note to be generally tagged with their associated and relevant tags. 
 	- I.e. The note file '*Sodium Hyaluronate*' 
-		- Has been assigned the following tags:
+		- Has been assigned the following tags relating to Rule 1:
 			- Phamacological_Management; Ocular_Drugs; Ocular_Lubricants
-		- It has also been assigned 
 		- #Pharmacological_Mangement #Ocular_Drugs #Ocular_Lubricants 
-		- #Tear_Film #Dry_Eye_Disease #Aqueous_Components 
-2. Note files listed under [[Overview - Ocular Diseases|Ocular Diseases]] and [[Overview - Pharmacological Management|Pharmacological Management]] will be additionally tagged with the specific structure it ascertains to with exceptions.
-3. Note files listed under [[Overview - Parts of the Eye|Parts of the Eye]] will be additionally tagged with either 'anterior' or 'posterior' in accordance to their location within the eye. 
-4. Note files listed under [[Overview - Pharmacological Management|Pharmacological Management]] will be tagged according to their purpose. 
+		-  #Dry_Eye_Disease #Aqueous_Components 
+2. Note Documents listed under [[Overview - Ocular Diseases|Ocular Diseases]] and [[Overview - Pharmacological Management|Pharmacological Management]] will be additionally tagged with the relevent structures and/or processes it ascertains to with exceptions.
+	- I.e. The note file '*Sodium Hyaluronate*' 
+		- Has been assigned the following tags relating to Rule 2:
+			- Tear_Film
+# Inter-document Links and Linking
+--- 
+Obsidian as a note-taking software allows to reference documents within documents. The author has leveraged this feature to provide professional/clinical insight. 
+
+1.  Note Documents listed under [[Overview - Pharmacological Management|Pharmacological Management]] will be additionally tagged with the disease they target. 
+	- I.e. The note file '*Sodium Hyaluronate*' 
+		- Has been assigned the following tags relating to Rule 3:
+			- Dry_Eye_Disease
 
 
