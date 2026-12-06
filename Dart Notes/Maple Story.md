@@ -36,7 +36,17 @@ American players tend to be "very excessive" in terms of commitment.
 - "If there is a reason to binge, they will binge"
 - So big streamers are putting in several hours of their live into [[Quanah World]]
 
-==Dart is very co
+- ==Dart is very concerned about this because it is unhealthy==
+- ==Dart also is concerned about the time commitment as it make it unfair for people who don't have that much time to dump in the game==
+- ==Dart dislikes the FOMO associated with the time gated concept of the game==
+
+- You also gain a badge
+
+# Badges
+---
+Equipment slot that improves your stats. 
+
+
 
 [[Armor]]
 -> Lasts until the end of the of the event
