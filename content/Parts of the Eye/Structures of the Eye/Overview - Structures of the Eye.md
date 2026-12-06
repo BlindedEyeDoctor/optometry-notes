@@ -1,7 +1,7 @@
 # Structures of the Eye
 ---
 These are the structures that are essential to the function of the eye.
-#Parts_of_the_Eye = #StructuresOfTheEye 
+#Parts_of_the_Eye = #Structures_of_the_Eye 
 
 | [[index|Main Menu]] |
 | [[Overview - Parts of the Eye|Go Back? -> Parts of the Eye]] |

@@ -1,4 +1,5 @@
 [
   "git-vault-sync",
-  "github-publish"
+  "github-publish",
+  "tag-wrangler"
 ]

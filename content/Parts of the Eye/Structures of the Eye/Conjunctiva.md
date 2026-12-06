@@ -1,7 +1,7 @@
 # Conjunctiva
 ---
 ....
-#Parts_of_the_Eye #StructuresOfTheEye #Conjuntiva 
+#Parts_of_the_Eye #Structures_of_the_Eye #Conjuntiva 
 # Layers and Locations
 ---
 Two distinct layers
