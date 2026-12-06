@@ -10,7 +10,7 @@ In accordance to the Obsidian's note-taking structure, each webpage is stored lo
 	- Hence it is has been stored and delegated, the following pathway: 
 		- ==content/Management/Pharmacological Management (Drugs)/Ocular Drugs/Ocular Lubricants/Aqueous Components/Sodium Hyaluronate== according to its location within obsidian's file selection. 
 
-The following is a list of rules that are relevant to the file pathway, storage and organization of note documents:
+The following is a list of general rules that apply to the file pathway, storage and organization of note documents:
 1. Note documents are stored in a way that makes sense to the author.
 ==**Disclaimer**==: the Author has ADHD the organization and subsequently the location of files is subject to change based on "perceived ease of learning/understanding".
 2. Note documents are stored under the following categories:
@@ -22,9 +22,9 @@ The following is a list of rules that are relevant to the file pathway, storage 
 	6. [[Overview - Risk Factors]] - related to ocular diseases, lists out known personal characteristics that may predispose a person to an ocular disease. 
 # Tagging
 ---
-For ease of searching specific documents, clinical diagnosis pipeline, and for visual representation as viewed as a flow chart, multiple 'tags' are assigned to each note document corresponding to demarcated features of the note. 
+For ease of searching specific documents, clinical diagnosis pipeline, and for visual representation as viewed as a graph, multiple 'tags' are assigned to each note document corresponding to demarcated features of the note. 
 
-The following is a list of rules that are relevant to tag assigning:
+The following is a list of general rules that apply to tag assigning:
 1. All Note Documents will be tagged according to their location in the [[Organization#File Browser|File Browser]]. 
 	- This allows each note to be generally tagged with their associated and relevant tags. 
 	- I.e. The note file '*Sodium Hyaluronate*' 
@@ -38,11 +38,12 @@ The following is a list of rules that are relevant to tag assigning:
 			- Tear_Film
 # Inter-document Links and Linking
 --- 
-Obsidian as a note-taking software allows to reference documents within documents. The author has leveraged this feature to provide professional/clinical insight. 
+Obsidian as a note-taking software allows the author to insert hyperlinks to link associated documents together. This has the effect of creating a comprehensive network in addition to building a visually represented relationship graph. The author has leveraged this feature to provide professional/clinical insight into a variety of topics. 
 
-1.  Note Documents listed under [[Overview - Pharmacological Management|Pharmacological Management]] will be additionally tagged with the disease they target. 
-	- I.e. The note file '*Sodium Hyaluronate*' 
-		- Has been assigned the following tags relating to Rule 3:
-			- Dry_Eye_Disease
+The following is a list of general rules that applies to linking documents:
+1. Note Documents listed under [[Overview - Ocular Diseases]]
+# Disclaimer
+---
+**Disclaimer**: In all 
 
 
