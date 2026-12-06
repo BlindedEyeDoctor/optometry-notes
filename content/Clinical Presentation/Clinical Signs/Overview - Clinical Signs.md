@@ -22,6 +22,7 @@ via the procedure that make their manifestations most visible.
 - [[Overview - Sclerotic Signs]]
 - [[Overview - Corneal Signs]]
 - [[Overview - Anterior Chamber Signs]]
+- [[Overview - Iris Signs]]
 [[Overview - Posterior Clinical Signs]]
 - [[Overview - Vitreous Signs]]
 - [[Overview - Retinal Signs]]
@@ -32,6 +33,6 @@ via the procedure that make their manifestations most visible.
 
 - [[Overview - ]]
 ### Via [[Overview - Gornioscopy|Gornioscopy]] #Gornioscopy
-- [[Overview - Uveal Signs]]
+- [[Overview - Iris Signs]]
 ### Via Multiple Modems: 
 - [[Overview - Neovascularization]]
