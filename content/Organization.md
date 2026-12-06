@@ -2,7 +2,7 @@
 ---
 This page hopes to outline all the organization liberties taken to make these notes as comprehensible as possible. 
 
-**Disclaimer**: all following rulings are subject to change. They are also overridden by specific organization styles that better reflect their portrayal and improve clinical understanding and learning; doccumentation of which can be found within their specific organisation doccuments. 
+**Disclaimer**: all following rulings are subject to change. They are also overridden by specific organization styles that better reflect their portrayal and improve clinical understanding and learning; documentation of which can be found within their specific organization documents. 
 # File Browser
 --- 
 In accordance to the Obsidian's note-taking structure, each webpage is stored locally on my computer as individual note documents (henceforth referred to as '*documents*'). Specific documents are assigned a 'pathway' akin to that of the 'File browser' corresponding to the names of the folders it is within. 
